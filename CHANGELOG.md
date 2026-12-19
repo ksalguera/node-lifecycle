@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.2.5](https://github.com/ksalguera/node-lifecycle/compare/v1.2.4...v1.2.5) (2026-12-19)
+
+
+### Bug Fixes
+
+* CVE-2026-137201 ([749c49f](https://github.com/ksalguera/node-lifecycle/commit/749c49fe853cbc7f4c6e81a9b9ef1ff7c9e74ffe))
+
 ## [1.2.4](https://github.com/ksalguera/node-lifecycle/compare/v1.2.3...v1.2.4) (2026-12-07)
 
 
