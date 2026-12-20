@@ -47,7 +47,7 @@
   },
   "devDependencies": {
     "@babel/core": "^7.29.7",
-    "@babel/preset-env": "^7.29.7",
+    "@babel/preset-env": "^8.1.5",
     "@babel/preset-typescript": "^7.29.7",
     "@types/jest": "^30.0.0",
     "@types/node": "^26.5.1",
